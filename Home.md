@@ -15,5 +15,4 @@ This part is not accomplished yet because in the current version of OpenSCAD the
 
 Another thing we want for the application in next version is a compilation for **Mac OS X** and another for **Linux**.
 
-
-https://github.com/senCille/senCilleSCAD/releases/download/V1.0/senCilleSCAD.exe
+[Download Installer Here](https://github.com/senCille/senCilleSCAD/releases/download/V1.0/Install.senCilleSCAD.exe)
