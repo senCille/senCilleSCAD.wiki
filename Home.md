@@ -17,4 +17,4 @@ Another thing we want for the application in next version is a compilation for *
 
 [Download Installer Here](https://github.com/senCille/senCilleSCAD/releases/download/V1.0/Install.senCilleSCAD.exe)
 
-![senCilleSCAD running on Windows.](https://github.com/senCille/senCilleSCAD/blob/master/WebImages/Running%20Example.png)
+![senCilleSCAD running on Windows.](https://github.com/senCille/senCilleSCAD/blob/master/WebImages/senCilleSCAD%20running.PNG)
